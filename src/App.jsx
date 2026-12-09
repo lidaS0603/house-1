@@ -22,7 +22,7 @@ function Home() {
         <h2>Отзывы клиентов</h2>
         <div style={{ display: 'flex', justifyContent: 'center', gap: '20px', marginTop: '20px', flexWrap: 'wrap' }}>
           <div style={{ border: '1px solid #ccc', padding: '20px', borderRadius: '8px', width: '300px', backgroundColor: '#f9f9f9', textAlign: 'left' }}>
-            <p>«Мы обратились в Архитектура Комфорта для строительства нашего первого дома, и остались в полном восторге! Строительство прошло в срок, а качество работ превзошло наши ожидания.»</p>
+            <p>«Мы обратились в Архитектуру Комфорта для строительства нашего первого дома, и остались в полном восторге! Строительство прошло в срок, а качество работ превзошло наши ожидания.»</p>
             <b>— Анна и Сергей Петровы</b>
           </div>
           <div style={{ border: '1px solid #ccc', padding: '20px', borderRadius: '8px', width: '300px', backgroundColor: '#f9f9f9', textAlign: 'left' }}>

@@ -1,14 +1,14 @@
 import { Routes, Route, Link } from 'react-router-dom';
 import { useState } from 'react';
 
-// --- ИМПОРТ КАРТИНОК ---
+
 import house1 from './assets/house1.jpg';
 import house2 from './assets/house2.jpg';
 import house3 from './assets/house3.jpg';
 import house4 from './assets/house4.jpg';
 import logo from './assets/logo.jpg';
 
-// --- СТРАНИЦА: ГЛАВНАЯ ---
+
 function Home() {
   return (
     <div style={{ padding: '40px', textAlign: 'center' }}>
@@ -30,8 +30,8 @@ function Home() {
             <b>— Игорь Сидоров</b>
           </div>
           <div style={{ border: '1px solid #ccc', padding: '20px', borderRadius: '8px', width: '300px', backgroundColor: '#f9f9f9', textAlign: 'left' }}>
-            <p>«В целом, мы довольны результатом. Работы были выполнены качественно, и команда всегда была на связи. Спасибо за вашу работу!»</p>
-            <b>— Елена Кузнецова</b>
+            <p>«В целом, мы довольны результатом. Работы были выполнены качественно, и команда всегда была на связи. Спасибо вашу работу!»</p>
+            <b>— Лена Кузнецова</b>
           </div>
         </div>
       </div>
@@ -39,7 +39,7 @@ function Home() {
   );
 }
 
-// --- СТРАНИЦА: КАЛЬКУЛЯТОР ---
+
 function Calculator() {
   const [area, setArea] = useState(100);
   const [floors, setFloors] = useState(1);
@@ -115,7 +115,7 @@ function Calculator() {
   );
 }
 
-// --- СТРАНИЦА: УСЛУГИ И ГАЛЕРЕЯ ---
+
 function Services() {
   return (
     <div style={{ padding: '40px', textAlign: 'center' }}>
@@ -152,7 +152,7 @@ function Services() {
   );
 }
 
-// --- СТРАНИЦА: О НАС ---
+
 function About() {
   return (
     <div style={{ padding: '40px', textAlign: 'center', maxWidth: '800px', margin: '0 auto' }}>
@@ -174,7 +174,7 @@ function About() {
   );
 }
 
-// --- СТРАНИЦА: КОНТАКТЫ ---
+
 function Contacts() {
   const [isSent, setIsSent] = useState(false);
 
@@ -224,7 +224,7 @@ function Contacts() {
   );
 }
 
-// --- ГЛАВНЫЙ КОМПОНЕНТ ---
+
 export default function App() {
   return (
     <div>
